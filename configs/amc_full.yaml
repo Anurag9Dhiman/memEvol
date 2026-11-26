@@ -1,0 +1,41 @@
+# Full AMC configuration with all components enabled
+dataset: erm
+split: train
+data_dir: data
+
+# Model settings
+embed_model: sentence-transformers/all-MiniLM-L6-v2
+lm_model: EleutherAI/gpt-neo-1.3B
+use_hf_lm: false
+device: cuda  # or cpu
+
+# Compression settings
+compression:
+  enabled: true
+  interval: 500
+  window: 2000
+  cluster_method: kmeans  # or hdbscan
+  k: 128
+
+# Priority control
+priority:
+  enabled: true
+  alpha: 0.1
+  gamma: 0.9
+  lambda1: 1.0  # utility weight
+  lambda2: 1.0  # recency weight
+  lambda3: 1.0  # confidence weight
+
+# Entropy regularization
+entropy:
+  lambda: 0.1  # medium entropy regularization
+
+# Retrieval settings
+retrieval:
+  k: 10
+  final_k: 3
+
+# Other hyperparameters
+decay_alpha: 0.0001
+beta: 5.0
+

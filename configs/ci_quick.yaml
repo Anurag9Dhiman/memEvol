@@ -1,0 +1,41 @@
+# CI/quick smoke test config
+dataset: erm
+split: train
+data_dir: data/sample
+
+# Model settings
+embed_model: sentence-transformers/all-MiniLM-L6-v2
+lm_model: gpt2  # Smaller model for CI
+use_hf_lm: false
+device: cpu
+
+# Compression settings
+compression:
+  enabled: true
+  interval: 50
+  window: 100
+  cluster_method: kmeans
+  k: 16
+
+# Priority control
+priority:
+  enabled: true
+  alpha: 0.1
+  gamma: 0.9
+  lambda1: 1.0
+  lambda2: 1.0
+  lambda3: 1.0
+
+# Entropy regularization
+entropy:
+  lambda: 0.0  # Disabled for speed
+
+# Retrieval settings
+retrieval:
+  k: 5
+  final_k: 2
+
+# Other hyperparameters
+decay_alpha: 0.0001
+beta: 5.0
+

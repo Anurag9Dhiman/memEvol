@@ -1,0 +1,35 @@
+# Ablation: no entropy regularization
+dataset: erm
+split: train
+data_dir: data
+
+embed_model: sentence-transformers/all-MiniLM-L6-v2
+lm_model: EleutherAI/gpt-neo-1.3B
+use_hf_lm: false
+device: cuda
+
+compression:
+  enabled: true
+  interval: 500
+  window: 2000
+  cluster_method: kmeans
+  k: 128
+
+priority:
+  enabled: true
+  alpha: 0.1
+  gamma: 0.9
+  lambda1: 1.0
+  lambda2: 1.0
+  lambda3: 1.0
+
+entropy:
+  lambda: 0.0  # No entropy regularization
+
+retrieval:
+  k: 10
+  final_k: 3
+
+decay_alpha: 0.0001
+beta: 5.0
+

@@ -1,0 +1,41 @@
+# Development config for quick iteration
+dataset: erm
+split: train
+data_dir: data/sample  # Use sample data for speed
+
+# Model settings
+embed_model: sentence-transformers/all-MiniLM-L6-v2
+lm_model: EleutherAI/gpt-neo-1.3B
+use_hf_lm: false
+device: cpu  # Use CPU for dev
+
+# Compression settings (faster for dev)
+compression:
+  enabled: true
+  interval: 100  # More frequent for testing
+  window: 200
+  cluster_method: kmeans
+  k: 32  # Smaller clusters
+
+# Priority control
+priority:
+  enabled: true
+  alpha: 0.1
+  gamma: 0.9
+  lambda1: 1.0
+  lambda2: 1.0
+  lambda3: 1.0
+
+# Entropy regularization
+entropy:
+  lambda: 0.1
+
+# Retrieval settings
+retrieval:
+  k: 5  # Smaller for dev
+  final_k: 3
+
+# Other hyperparameters
+decay_alpha: 0.0001
+beta: 5.0
+

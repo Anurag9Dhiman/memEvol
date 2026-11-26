@@ -1,0 +1,4 @@
+file,k_label,run_index,avg,median,min,max,count,seed,k_meta,epochs
+/Users/anuragdhiman/Documents/MemEVol/aggregate_k5.json,5,0,0.7466666666666667,1.0,0.0,1.0,600,0,5,3
+/Users/anuragdhiman/Documents/MemEVol/aggregate_k5.json,5,1,0.7366666666666667,1.0,0.0,1.0,600,1,5,3
+/Users/anuragdhiman/Documents/MemEVol/aggregate_k5.json,5,2,0.7366666666666667,1.0,0.0,1.0,600,2,5,3

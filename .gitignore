@@ -221,3 +221,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------------------------------------------------------------
+# MemEVol project-specific
+# ---------------------------------------------------------------
+
+# Virtual environments used in this project
+amc_env/
+
+# Experiment outputs (keep directory structure, ignore large artifacts)
+outputs/**/*.pt
+outputs/**/memory*.json
+outputs/**/checkpoint*.pt
+
+# Old / ad-hoc result dumps
+results*.json
+rewards*.csv
+aggregate*.json
+
+# Run logs
+experiment_logs/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.tmp
+*.bak

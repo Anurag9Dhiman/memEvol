@@ -1,0 +1,22 @@
+dataset: gsm8k
+split: test
+data_dir: data
+embed_model: sentence-transformers/all-MiniLM-L6-v2
+lm_model: Qwen/Qwen2.5-7B-Instruct
+use_hf_lm: true
+model_provider: hf
+device: mps
+compression:
+  enabled: true
+  interval: 100
+  cluster_method: kmeans
+  k: 64
+priority:
+  enabled: true
+  alpha: 0.1
+  gamma: 0.9
+retrieval:
+  k: 5
+  final_k: 3
+entropy:
+  lambda: 0.01

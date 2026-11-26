@@ -1,0 +1,4 @@
+Experiment,Status,Accuracy,Memory Eff.,Episodes
+hero_llama3_gsm8k,❌ Missing,,,
+hero_qwen_gsm8k,✅ Complete,0.0000,0.0000,0.0
+hero_gemini_hotpotqa,✅ Complete,0.0220,0.0086,7400.0

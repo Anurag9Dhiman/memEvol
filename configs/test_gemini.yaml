@@ -1,0 +1,17 @@
+dataset: erm
+split: train
+data_dir: data/sample
+embed_model: sentence-transformers/all-MiniLM-L6-v2
+lm_model: gemini-1.5-flash
+use_hf_lm: false
+model_provider: gemini
+device: cpu
+compression:
+  enabled: false
+priority:
+  enabled: false
+retrieval:
+  k: 2
+  final_k: 1
+entropy:
+  lambda: 0.0
